@@ -44,6 +44,14 @@ function EnvelopeIcon({ className }: { className?: string }) {
   );
 }
 
+function BoltIcon({ className }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
+      <path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z" />
+    </svg>
+  );
+}
+
 // ─────────────────── sub-components ────────────────────
 
 function PillLink({ href, icon, children }: { href: string; icon: React.ReactNode; children: React.ReactNode }) {
@@ -105,9 +113,12 @@ export default function Home() {
               i also train and set up llm systems.
             </p>
 
-            <div className="mt-6">
+            <div className="mt-6 flex flex-wrap gap-3">
               <PillLink href="https://github.com/jim707t" icon={<FontAwesomeIcon icon={faGithub} className="w-4 h-4" />}>
                 github.com/jim707t
+              </PillLink>
+              <PillLink href="/services" icon={<BoltIcon className="w-4 h-4" />}>
+                services: ai assistants &amp; automations
               </PillLink>
             </div>
           </div>
