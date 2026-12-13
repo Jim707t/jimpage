@@ -216,6 +216,25 @@ const SERVICES = [
   },
 ];
 
+const ORGS = [
+  {
+    t: 'a help assistant for residents or students',
+    d: 'answers the questions your front desk gets all day: hours, permits, forms, enrollment, deadlines. in english, spanish or any language people write in. anything it isn\'t sure about goes to a person.',
+  },
+  {
+    t: 'inbox & request sorting for staff',
+    d: 'incoming emails and requests get sorted, routed to the right office, and arrive with a draft reply. a person approves everything before it goes out.',
+  },
+  {
+    t: 'connect your departments',
+    d: 'when one office has to copy information into another office\'s system by hand, i connect them so it moves on its own. fewer emails back and forth, fewer things lost.',
+  },
+  {
+    t: 'automatic reports',
+    d: 'the weekly or monthly report someone builds by hand gets pulled together and sent automatically, with a short ai summary on top.',
+  },
+];
+
 const STEPS = [
   { t: 'tell me what eats your time', d: 'one message is enough.' },
   { t: '15-min call', d: 'then a fixed price. no surprises.' },
@@ -267,7 +286,7 @@ export default function Services() {
           <p className="font-mono text-xs tracking-widest uppercase text-nebula-tertiary/70 mb-4">services</p>
           <h2 className="font-mono text-2xl md:text-4xl text-white/90 leading-tight">
             <span className="text-nebula-primary">&gt;</span> i build ai assistants and automations
-            <br className="hidden md:block" /> for small businesses.
+            <br className="hidden md:block" /> for small businesses and local organizations.
           </h2>
           <p className="mt-5 font-mono text-white/55 text-base md:text-lg">
             you run the business. the boring, repetitive part runs itself.
@@ -311,6 +330,30 @@ export default function Services() {
             </div>
           </Section>
         ))}
+
+        {/* ── for schools & local government ── */}
+        <Section>
+          <Prompt>for schools, colleges &amp; local government</Prompt>
+          <p className="mt-3 font-mono text-white/55">
+            same idea, bigger inbox. i help offices that answer the same questions every day.
+          </p>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            {ORGS.map((o) => (
+              <div
+                key={o.t}
+                className="rounded-xl border border-nebula-tertiary/15 bg-space-dark/40 backdrop-blur-md p-5"
+              >
+                <p className="font-mono text-white/85">
+                  <span className="text-nebula-primary">›</span> {o.t}
+                </p>
+                <p className="mt-2 font-mono text-sm text-white/60 leading-relaxed">{o.d}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-6 font-mono text-sm text-white/55">
+            based in orange, nj. give me the problem, i build it mostly remotely. fixed price, quoted after a short call.
+          </p>
+        </Section>
 
         {/* ── how it works ── */}
         <Section>
