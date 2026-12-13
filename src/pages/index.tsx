@@ -15,7 +15,7 @@ import SubstackIcon from '@/components/SubstackIcon';
 // Email is stored as reversed base64 and only decoded in the browser after the
 // page loads, so it never appears in the HTML or the JS bundle as plain text.
 // Stops simple scrapers; a bot that runs JavaScript can still read it.
-const EMAIL_ENCODED = '=UWbu42b09mcwBkbpJ3btVmbtlma';
+const EMAIL_ENCODED = '==QbvNmLulmcv1WZu1WaqBEdjFGdu92Y';
 
 function useEmail() {
   const [email, setEmail] = React.useState<string | null>(null);

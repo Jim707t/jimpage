@@ -167,10 +167,10 @@ describe('Home page — social links', () => {
 
   it('has a mailto link with the contact email', () => {
     const link = screen.getAllByRole('link').find(
-      (a) => (a as HTMLAnchorElement).getAttribute('href') === 'mailto:jimnemorin@proton.me'
+      (a) => (a as HTMLAnchorElement).getAttribute('href') === 'mailto:contact@jimnemorin.com'
     );
     expect(link).toBeDefined();
-    expect(screen.getByText('jimnemorin@proton.me')).toBeInTheDocument();
+    expect(screen.getByText('contact@jimnemorin.com')).toBeInTheDocument();
   });
 
   it('no longer shows the "you can find me here" heading', () => {

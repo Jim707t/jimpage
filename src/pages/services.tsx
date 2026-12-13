@@ -6,7 +6,7 @@ import { motion } from 'framer-motion';
 import Layout from '@/components/Layout';
 
 // Same scrambled address as the home page: decoded in the browser only.
-const EMAIL_ENCODED = '=UWbu42b09mcwBkbpJ3btVmbtlma';
+const EMAIL_ENCODED = '==QbvNmLulmcv1WZu1WaqBEdjFGdu92Y';
 const SUBJECT = encodeURIComponent('ai assistant / automation for my business');
 
 function useMailto() {
